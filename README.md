@@ -1,5 +1,11 @@
 # Button!
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/gjw1994120-rgb/button-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/gjw1994120-rgb/button-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
+Built for the [make.fun “Make the best curling game” bounty](https://make.fun/bounty/best-curling-game-20261228-2125).
+
 A tiny curling duel that runs offline in a single HTML file. You throw the red
 stones, the CPU throws yellow. Four ends, four stones each per end — land
 closest to the button (the centre of the house) to score.
